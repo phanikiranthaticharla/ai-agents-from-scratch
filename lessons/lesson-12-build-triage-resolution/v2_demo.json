@@ -1,0 +1,173 @@
+{
+  "triage_model": "claude-haiku-4-5",
+  "resolution_model": "claude-sonnet-5",
+  "tickets": [
+    {
+      "ticket_id": "T-101",
+      "text": "Hi, my order A1001 arrived but the mouse stopped working after two days. I'd like my money back.",
+      "triage": {
+        "category": "refund",
+        "urgency": "high",
+        "reason": "Customer received defective mouse that stopped working after two days and is requesting a refund"
+      },
+      "triage_stats": {
+        "model": "claude-haiku-4-5",
+        "input_tokens": 804,
+        "output_tokens": 85,
+        "ms": 1383
+      },
+      "resolution": {
+        "model": "claude-sonnet-5",
+        "calls": [
+          {
+            "input_tokens": 797,
+            "tools": [
+              {
+                "name": "look_up_order",
+                "input": {
+                  "order_id": "A1001"
+                }
+              },
+              {
+                "name": "search_policies",
+                "input": {
+                  "query": "faulty item refund"
+                }
+              }
+            ]
+          },
+          {
+            "input_tokens": 1223,
+            "tools": []
+          }
+        ],
+        "ms": 3569
+      },
+      "answer": "Thanks for confirming, order A1001 (Wireless Mouse, $24.99) qualifies for our faulty item policy since it stopped working within a year of delivery. You're entitled to a refund or replacement, no need for original packaging\u2014just send us a photo of the issue along with your order ID. I can't process the refund myself, so I'll flag this for our team to action.",
+      "final_version": 3
+    },
+    {
+      "ticket_id": "T-102",
+      "text": "Has my keyboard order A1002 shipped yet?",
+      "triage": {
+        "category": "question",
+        "urgency": "low",
+        "reason": "Customer asking about shipping status of their order"
+      },
+      "triage_stats": {
+        "model": "claude-haiku-4-5",
+        "input_tokens": 790,
+        "output_tokens": 75,
+        "ms": 871
+      },
+      "resolution": {
+        "model": "claude-sonnet-5",
+        "calls": [
+          {
+            "input_tokens": 780,
+            "tools": [
+              {
+                "name": "look_up_order",
+                "input": {
+                  "order_id": "A1002"
+                }
+              }
+            ]
+          },
+          {
+            "input_tokens": 885,
+            "tools": []
+          }
+        ],
+        "ms": 1763
+      },
+      "answer": "Your Mechanical Keyboard order (A1002) is already shipped and currently in transit. Let me know if you'd like any other details!",
+      "final_version": 3
+    },
+    {
+      "ticket_id": "T-103",
+      "text": "This is the third time I'm asking. Where is my keyboard, order A1002? Nobody ever replies.",
+      "triage": {
+        "category": "complaint",
+        "urgency": "high",
+        "reason": "Customer has asked multiple times about missing order and is not receiving responses."
+      },
+      "triage_stats": {
+        "model": "claude-haiku-4-5",
+        "input_tokens": 802,
+        "output_tokens": 80,
+        "ms": 994
+      },
+      "resolution": {
+        "model": "claude-sonnet-5",
+        "calls": [
+          {
+            "input_tokens": 798,
+            "tools": [
+              {
+                "name": "look_up_order",
+                "input": {
+                  "order_id": "A1002"
+                }
+              }
+            ]
+          },
+          {
+            "input_tokens": 903,
+            "tools": []
+          }
+        ],
+        "ms": 2110
+      },
+      "answer": "I'm sorry for the frustration and delay. Good news: order A1002 (Mechanical Keyboard, $89.00) is currently in transit, meaning it's on its way to you. I don't have a specific delivery date from this system, but if it doesn't arrive soon, let us know and we can look into it further.",
+      "final_version": 3
+    }
+  ],
+  "store_history": [
+    {
+      "ticket": "T-101",
+      "by": "customer",
+      "result": "created v1"
+    },
+    {
+      "ticket": "T-101",
+      "by": "triage",
+      "result": "saved v2"
+    },
+    {
+      "ticket": "T-101",
+      "by": "resolution",
+      "result": "saved v3"
+    },
+    {
+      "ticket": "T-102",
+      "by": "customer",
+      "result": "created v1"
+    },
+    {
+      "ticket": "T-102",
+      "by": "triage",
+      "result": "saved v2"
+    },
+    {
+      "ticket": "T-102",
+      "by": "resolution",
+      "result": "saved v3"
+    },
+    {
+      "ticket": "T-103",
+      "by": "customer",
+      "result": "created v1"
+    },
+    {
+      "ticket": "T-103",
+      "by": "triage",
+      "result": "saved v2"
+    },
+    {
+      "ticket": "T-103",
+      "by": "resolution",
+      "result": "saved v3"
+    }
+  ]
+}

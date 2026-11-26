@@ -1,0 +1,34 @@
+{
+  "history": [
+    {
+      "ticket": "T-201",
+      "by": "customer",
+      "result": "created v1"
+    },
+    {
+      "ticket": "T-201",
+      "by": "agent A",
+      "result": "saved v2"
+    },
+    {
+      "ticket": "T-201",
+      "by": "resolution",
+      "result": "REFUSED: read v1, it's now v2"
+    },
+    {
+      "ticket": "T-201",
+      "by": "resolution",
+      "result": "saved v3"
+    }
+  ],
+  "final": {
+    "id": "T-201",
+    "version": 3,
+    "text": "Refund for order A1001, the mouse was used.",
+    "triage": null,
+    "notes": [
+      "refund denied: item used"
+    ],
+    "status": "resolved"
+  }
+}
