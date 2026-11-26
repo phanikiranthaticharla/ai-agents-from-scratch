@@ -1,0 +1,77 @@
+{
+  "model": "claude-sonnet-5",
+  "turns": [
+    {
+      "turn": 1,
+      "customer": "Hi, my order A1001 arrived but the mouse stopped working after two days.",
+      "agent": "I'm sorry to hear about the mouse, order A1001. Since it stopped working within 1 year of delivery, you're covered under our faulty item policy, we can replace it or refund it, your choice, no original packaging needed. Just send a photo of the problem along with your order ID to get that started.",
+      "calls": [
+        {
+          "input_tokens": 773,
+          "tools": [
+            {
+              "name": "look_up_order",
+              "input": {
+                "order_id": "A1001"
+              }
+            },
+            {
+              "name": "search_policies",
+              "input": {
+                "query": "faulty item return"
+              }
+            }
+          ]
+        },
+        {
+          "input_tokens": 1190,
+          "tools": []
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "customer": "Can I get my money back instead of a new one?",
+      "agent": "Yes, since this is a faulty item you can choose a refund instead of a replacement. Just send a photo of the issue along with your order ID (A1001) to get that processed. Keep in mind I can't issue the refund myself here, but this confirms you're eligible to request it.",
+      "calls": [
+        {
+          "input_tokens": 1301,
+          "tools": []
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "customer": "Also, has my keyboard order A1002 shipped yet?",
+      "agent": "Your keyboard order A1002 has shipped and is currently in transit. It hasn't arrived yet, but it's on its way.",
+      "calls": [
+        {
+          "input_tokens": 1411,
+          "tools": [
+            {
+              "name": "look_up_order",
+              "input": {
+                "order_id": "A1002"
+              }
+            }
+          ]
+        },
+        {
+          "input_tokens": 1505,
+          "tools": []
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "customer": "How much did I spend on both orders together?",
+      "agent": "Order A1001 (Wireless Mouse) was 24.99 and order A1002 (Mechanical Keyboard) was 89.00, so together that's 113.99.",
+      "calls": [
+        {
+          "input_tokens": 1562,
+          "tools": []
+        }
+      ]
+    }
+  ]
+}
