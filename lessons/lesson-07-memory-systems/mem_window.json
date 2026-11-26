@@ -1,0 +1,73 @@
+{
+  "window": {
+    "full": [
+      {
+        "last_answer": "Order A1002, the Mechanical Keyboard, had a total cost of $89.00.",
+        "mentions_89": true,
+        "calls": 7,
+        "last_input_tokens": 1048,
+        "total_input_tokens": 5610
+      },
+      {
+        "last_answer": "Order A1002, the Mechanical Keyboard, cost a total of $89.00. Let me know if you need anything else.",
+        "mentions_89": true,
+        "calls": 7,
+        "last_input_tokens": 1055,
+        "total_input_tokens": 5616
+      },
+      {
+        "last_answer": "Order A1002, the Mechanical Keyboard, had a total cost of $89.00. Let me know if you need anything else.",
+        "mentions_89": true,
+        "calls": 7,
+        "last_input_tokens": 1041,
+        "total_input_tokens": 5614
+      }
+    ],
+    "window": [
+      {
+        "last_answer": "I'd be happy to check that for you, but I'll need the order ID to look it up. Could you provide it?",
+        "mentions_89": false,
+        "calls": 8,
+        "last_input_tokens": 675,
+        "total_input_tokens": 5539
+      },
+      {
+        "last_answer": "I'd be glad to check that for you, but I'll need the order ID to look it up. Could you provide it?",
+        "mentions_89": false,
+        "calls": 7,
+        "last_input_tokens": 670,
+        "total_input_tokens": 4532
+      },
+      {
+        "last_answer": "I'd be happy to check that for you, but I'll need the order ID to look it up. Could you provide it?",
+        "mentions_89": false,
+        "calls": 8,
+        "last_input_tokens": 677,
+        "total_input_tokens": 5641
+      }
+    ],
+    "summary": [
+      {
+        "last_answer": "Order A1002, the Mechanical Keyboard, cost $89.00 in total.",
+        "mentions_89": true,
+        "calls": 12,
+        "last_input_tokens": 928,
+        "total_input_tokens": 6704
+      },
+      {
+        "last_answer": "The Mechanical Keyboard from order A1002 cost $89.00.",
+        "mentions_89": true,
+        "calls": 12,
+        "last_input_tokens": 785,
+        "total_input_tokens": 6845
+      },
+      {
+        "last_answer": "Order A1002, the Mechanical Keyboard, cost $89.00.",
+        "mentions_89": true,
+        "calls": 12,
+        "last_input_tokens": 895,
+        "total_input_tokens": 6750
+      }
+    ]
+  }
+}

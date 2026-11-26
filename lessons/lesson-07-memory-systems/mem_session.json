@@ -1,0 +1,28 @@
+{
+  "session": {
+    "turns": [
+      [
+        "Hi, can you check on order A1002?",
+        "Here's what I found for order A1002:\n\nItem: Mechanical Keyboard\nStatus: In transit\nTotal: $89.00\n\nLet me know if you'd like any more details."
+      ],
+      [
+        "And how much did it cost?",
+        "The total for order A1002 is $89.00."
+      ]
+    ],
+    "calls": [
+      {
+        "input_tokens": 550,
+        "output_tokens": 53
+      },
+      {
+        "input_tokens": 644,
+        "output_tokens": 57
+      },
+      {
+        "input_tokens": 711,
+        "output_tokens": 16
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "episodic": {
+    "no memory": [
+      "I'm sorry to hear your mouse stopped working again. To look into this for you, could you please provide the order ID associated with that mouse purchase? Once I have that, I can check the order details for you.",
+      "Hi there, sorry to hear your mouse is giving you trouble again. Could you please provide the order ID for the mouse purchase so I can look up the details?",
+      "I'm sorry to hear your mouse is giving you trouble again. To look into this, I'll need the specific order ID for that mouse purchase (not the customer ID). Could you please provide the order ID? It usually starts with something like \"O-\" followed by numbers, or similar format."
+    ],
+    "episodic memory": [
+      "I'm sorry to hear your mouse stopped working again. I pulled up order A1001 (Wireless Mouse, $24.99) and I can see it shows as delivered, which matches the replacement sent after your last ticket (T-480).\n\nI also see the note from that ticket that you'd prefer a refund rather than another replacement if this happened again. I want to make sure that request is honored, but I'm not able to process refunds or replacements myself. I'll need to hand this off to the team that can issue a refund. I'll flag your case with the order details and your stated preference for a refund so they have full context.\n\nIs there anything else you'd like me to note for them, or any other details about the issue (like when it stopped working or what the problem is) that would help your case?",
+      "Thanks for the details. I found your order A1001 for the Wireless Mouse ($24.99), which shows as delivered. I also see from your previous ticket (T-480) that this same mouse was replaced two weeks ago, and that you mentioned you'd prefer a refund rather than another replacement if the issue happened again.\n\nI want to let you know upfront that I'm not able to process refunds, cancellations, or replacements directly from here. What I can do is document that the replacement mouse has also failed and that you are requesting a refund this time, so that the right team can follow up and take action.\n\nWould you like me to log this request with those details noted, so it can be handled accordingly?",
+      "Thanks for letting us know, and sorry to hear the replacement mouse from order A1001 has also stopped working.\n\nI see from our records that this is the same order (Wireless Mouse, delivered, $24.99) that was replaced two weeks ago under ticket T-480, and that you'd mentioned preferring a refund over another replacement if this happened again.\n\nI'm not able to process refunds or replacements directly from my end, but I'm escalating this to our support team with that context so they can arrange a refund for you as requested. You should hear back soon about next steps. Is there anything else I can note for them before I do?"
+    ]
+  }
+}

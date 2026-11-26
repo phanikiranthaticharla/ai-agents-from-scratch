@@ -1,0 +1,37 @@
+{
+  "embed": {
+    "query": "Can I send my mouse back?",
+    "word_overlap": [
+      [
+        "Refunds are available within 30 days of delivery for unused items in original packaging.",
+        0.0
+      ],
+      [
+        "Orders can be cancelled for free within 1 hour of being placed.",
+        0.118
+      ],
+      [
+        "Shipping delays beyond 10 business days qualify for a shipping cost refund.",
+        0.0
+      ]
+    ],
+    "embedding": {
+      "model": "all-MiniLM-L6-v2",
+      "dimensions": 384,
+      "scores": [
+        [
+          "Refunds are available within 30 days of delivery for unused items in original packaging.",
+          0.224
+        ],
+        [
+          "Orders can be cancelled for free within 1 hour of being placed.",
+          0.139
+        ],
+        [
+          "Shipping delays beyond 10 business days qualify for a shipping cost refund.",
+          0.129
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "grow": {
+    "rows": [
+      {
+        "turn": 1,
+        "calls": 2,
+        "input_tokens": [
+          550,
+          669
+        ]
+      },
+      {
+        "turn": 2,
+        "calls": 1,
+        "input_tokens": [
+          740
+        ]
+      },
+      {
+        "turn": 3,
+        "calls": 1,
+        "input_tokens": [
+          770
+        ]
+      },
+      {
+        "turn": 4,
+        "calls": 1,
+        "input_tokens": [
+          832
+        ]
+      },
+      {
+        "turn": 5,
+        "calls": 1,
+        "input_tokens": [
+          885
+        ]
+      },
+      {
+        "turn": 6,
+        "calls": 1,
+        "input_tokens": [
+          1000
+        ]
+      },
+      {
+        "turn": 7,
+        "calls": 2,
+        "input_tokens": [
+          1076,
+          1168
+        ]
+      },
+      {
+        "turn": 8,
+        "calls": 1,
+        "input_tokens": [
+          1234
+        ]
+      }
+    ]
+  }
+}
