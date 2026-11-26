@@ -17,6 +17,11 @@ The running example is **MiniDesk**, a customer-support agent. It starts tiny an
 | 5 | Prompting as Engineering | [▶ watch](https://youtu.be/z3aIJCzRs0w) | [`lessons/lesson-05-prompting-as-engineering`](lessons/lesson-05-prompting-as-engineering) |
 | 6 | Tool Use & Function Calling | [▶ watch](https://youtu.be/-IHbSGgvPFw) | [`lessons/lesson-06-tool-use-and-function-calling`](lessons/lesson-06-tool-use-and-function-calling) |
 | 7 | Memory Systems | coming soon | |
+| 8 | RAG as an Agent's Tool | coming soon | [`lessons/lesson-08-rag-as-a-tool`](lessons/lesson-08-rag-as-a-tool) |
+| 9 | Build: Tools, Memory & RAG (MiniDesk v1) | coming soon | [`lessons/lesson-09-build-tools-memory-rag`](lessons/lesson-09-build-tools-memory-rag) |
+| 10 | Multi-Agent Topologies | coming soon | concepts only |
+| 11 | State, Coordination & Race Conditions | [▶ watch](https://youtu.be/VZM2e_sLaVM) | concepts only |
+| 12 | Build: Triage + Resolution Agents (MiniDesk v2) | coming soon | [`lessons/lesson-12-build-triage-resolution`](lessons/lesson-12-build-triage-resolution) |
 
 Each lesson folder is a **complete, runnable snapshot** of MiniDesk at that point in the course.
 Folders never change after their video is published, so the code always matches what you saw on screen.
