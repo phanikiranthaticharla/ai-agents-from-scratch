@@ -1,0 +1,337 @@
+{
+  "model": "claude-sonnet-5",
+  "pipeline": {
+    "chunks": [
+      "Returns and refunds",
+      "Faulty or damaged items",
+      "Cancellations",
+      "Shipping times",
+      "Where we ship",
+      "Changing an order",
+      "Payments",
+      "Price matching",
+      "Warranty",
+      "Privacy"
+    ],
+    "words": [
+      45,
+      43,
+      36,
+      35,
+      26,
+      39,
+      23,
+      33,
+      21,
+      24
+    ],
+    "dims": 384,
+    "query": "Can I send my mouse back?",
+    "ranking": [
+      [
+        "Warranty",
+        0.331
+      ],
+      [
+        "Returns and refunds",
+        0.229
+      ],
+      [
+        "Faulty or damaged items",
+        0.225
+      ],
+      [
+        "Changing an order",
+        0.21
+      ],
+      [
+        "Cancellations",
+        0.19
+      ],
+      [
+        "Privacy",
+        0.161
+      ],
+      [
+        "Price matching",
+        0.115
+      ],
+      [
+        "Shipping times",
+        0.11
+      ],
+      [
+        "Payments",
+        0.059
+      ],
+      [
+        "Where we ship",
+        0.05
+      ]
+    ]
+  },
+  "nosearch": {
+    "mode": "none",
+    "turns": [
+      [
+        "Can I send my mouse back?",
+        "I can help look into that for you. Could you please provide the order ID for the mouse you'd like to return? Once I look it up, I can share the order details, though please note I'm not able to process refunds or returns directly here - I can give you the information you need to proceed."
+      ]
+    ],
+    "trace": [],
+    "model_calls": 1,
+    "input_tokens": [
+      547
+    ],
+    "total_input_tokens": 547
+  },
+  "tool": {
+    "mode": "tool",
+    "turns": [
+      [
+        "Can I send my mouse back?",
+        "Yes, as long as the mouse is unused, in its original packaging, and within 30 days of delivery, you can return it for a refund. If it's faulty or damaged, that's handled differently (no need for original packaging, just send a photo with your order ID). Do you have an order ID so I can check the delivery date?"
+      ]
+    ],
+    "trace": [
+      {
+        "tool": "search_policies",
+        "input": {
+          "query": "return policy for unused items"
+        },
+        "titles": [
+          "Returns and refunds",
+          "Faulty or damaged items",
+          "Cancellations"
+        ]
+      }
+    ],
+    "model_calls": 2,
+    "input_tokens": [
+      805,
+      1166
+    ],
+    "total_input_tokens": 1971
+  },
+  "always": {
+    "always": [
+      {
+        "mode": "always",
+        "turns": [
+          [
+            "Where is my order A1002?",
+            "Your order A1002 (Mechanical Keyboard, $89.00) is currently in transit. It should arrive soon, but let me know if you'd like help tracking it further or have other questions."
+          ]
+        ],
+        "trace": [
+          {
+            "auto_search": "Where is my order A1002?",
+            "titles": [
+              "Changing an order",
+              "Faulty or damaged items",
+              "Cancellations"
+            ]
+          },
+          {
+            "tool": "look_up_order",
+            "input": {
+              "order_id": "A1002"
+            },
+            "titles": []
+          }
+        ],
+        "model_calls": 2,
+        "input_tokens": [
+          870,
+          977
+        ],
+        "total_input_tokens": 1847
+      },
+      {
+        "mode": "always",
+        "turns": [
+          [
+            "Can I send my mouse back?",
+            "Yes, you can return your mouse if it's unused, in its original packaging, and within 30 days of delivery\u2014just start the return from your order page. If the mouse is faulty or stopped working within a year, you don't need the original packaging; just send a photo of the issue along with your order ID. Let me know which situation applies so I can guide you further."
+          ]
+        ],
+        "trace": [
+          {
+            "auto_search": "Can I send my mouse back?",
+            "titles": [
+              "Warranty",
+              "Returns and refunds",
+              "Faulty or damaged items"
+            ]
+          }
+        ],
+        "model_calls": 1,
+        "input_tokens": [
+          866
+        ],
+        "total_input_tokens": 866
+      }
+    ],
+    "tool": [
+      {
+        "mode": "tool",
+        "turns": [
+          [
+            "Where is my order A1002?",
+            "Your order A1002 (Mechanical Keyboard, $89.00) is currently in transit. I don't have specific delivery date or tracking details beyond that status, so if you need more precise tracking info, I can pass this along to a human."
+          ]
+        ],
+        "trace": [
+          {
+            "tool": "look_up_order",
+            "input": {
+              "order_id": "A1002"
+            },
+            "titles": []
+          }
+        ],
+        "model_calls": 2,
+        "input_tokens": [
+          804,
+          909
+        ],
+        "total_input_tokens": 1713
+      },
+      {
+        "mode": "tool",
+        "turns": [
+          [
+            "Can I send my mouse back?",
+            "Yes, you can return your mouse if it's unused and still in its original packaging, within 30 days of delivery\u2014just start the return from your order page, and the refund goes back to your original payment method within 5 business days once we receive it. If the mouse is faulty or defective instead, it's covered by a 1-year warranty and doesn't need the original packaging\u2014just send a photo of the issue along with your order ID. Do you have the order ID so I can check its details?"
+          ]
+        ],
+        "trace": [
+          {
+            "tool": "search_policies",
+            "input": {
+              "query": "return policy for electronics/accessories like a mouse"
+            },
+            "titles": [
+              "Warranty",
+              "Faulty or damaged items",
+              "Returns and refunds"
+            ]
+          }
+        ],
+        "model_calls": 2,
+        "input_tokens": [
+          805,
+          1183
+        ],
+        "total_input_tokens": 1988
+      }
+    ]
+  },
+  "rewrite": {
+    "mode": "tool",
+    "turns": [
+      [
+        "Hi, my order A1001 arrived but I don't really like it.",
+        "Good news\u2014your Wireless Mouse (order A1001, $24.99) was delivered, and since you simply don't like it, you can return it for a refund as long as it's unused and in its original packaging, within 30 days of delivery. You'd start the return from your order page, and once it's back at the warehouse, the refund goes to your original payment method within 5 business days. Let me know if you'd like help with anything else!"
+      ],
+      [
+        "Can I send it back?",
+        "Yes, you can send it back. Since you're outside the 1-hour cancellation window but within 30 days of delivery, just start the return process from your order page, and make sure the mouse is unused and in its original packaging. I'm not able to initiate the return myself, but once you start it and it's received at the warehouse, your refund will be processed within 5 business days."
+      ]
+    ],
+    "trace": [
+      {
+        "tool": "look_up_order",
+        "input": {
+          "order_id": "A1001"
+        },
+        "titles": []
+      },
+      {
+        "tool": "search_policies",
+        "input": {
+          "query": "return policy for unused or unwanted items"
+        },
+        "titles": [
+          "Returns and refunds",
+          "Faulty or damaged items",
+          "Cancellations"
+        ]
+      }
+    ],
+    "model_calls": 3,
+    "input_tokens": [
+      816,
+      1287,
+      1426
+    ],
+    "total_input_tokens": 3529,
+    "agent_query_top": [
+      "Returns and refunds",
+      0.433
+    ],
+    "agent_queries": [
+      "return policy for unused or unwanted items"
+    ],
+    "raw_query_top": [
+      "Faulty or damaged items",
+      0.392
+    ],
+    "raw_query_ranking": [
+      [
+        "Faulty or damaged items",
+        0.392
+      ],
+      [
+        "Changing an order",
+        0.376
+      ],
+      [
+        "Cancellations",
+        0.316
+      ]
+    ]
+  },
+  "nothing": {
+    "mode": "tool",
+    "turns": [
+      [
+        "Do you offer gift wrapping?",
+        "I don't see anything in our policy handbook about gift wrapping, so I'm not able to confirm whether we offer it. I can pass this question along to a human team member if you'd like a definitive answer."
+      ]
+    ],
+    "trace": [
+      {
+        "tool": "search_policies",
+        "input": {
+          "query": "gift wrapping"
+        },
+        "titles": [
+          "Faulty or damaged items",
+          "Payments",
+          "Where we ship"
+        ]
+      }
+    ],
+    "model_calls": 2,
+    "input_tokens": [
+      807,
+      1082
+    ],
+    "total_input_tokens": 1889,
+    "ranking": [
+      [
+        "Payments",
+        0.179
+      ],
+      [
+        "Where we ship",
+        0.178
+      ],
+      [
+        "Privacy",
+        0.175
+      ]
+    ]
+  }
+}
